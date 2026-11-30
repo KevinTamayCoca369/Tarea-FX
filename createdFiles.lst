@@ -1,0 +1,11 @@
+modelo\Proyecto.class
+ec\edu\espol\deberfx\SecondaryController.class
+modelo\TareaEstado.class
+ec\edu\espol\deberfx\CalculadoraEspolController.class
+modelo\Tarea.class
+ec\edu\espol\deberfx\PrimaryController.class
+modelo\ProyectoGrupal.class
+module-info.class
+modelo\Plataforma.class
+ec\edu\espol\deberfx\App.class
+modelo\Integrante.class
